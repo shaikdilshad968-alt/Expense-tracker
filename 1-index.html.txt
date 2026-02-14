@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+<div class="main-container">
+
+    <div class="header">
+        <h1>My Expense Tracker</h1>
+        <p>My monthly spending</p>
+    </div>
+
+    <div class="summary">
+        <div class="summary-card">
+            <h3>Total Spent</h3>
+            <p>$1200</p>
+        </div>
+
+        <div class="summary-card">
+            <h3>Highest Category</h3>
+            <p>Shopping</p>
+        </div>
+
+        <div class="summary-card">
+            <h3>Current Month</h3>
+            <p>February</p>
+        </div>
+    </div>
+
+    <div class="Categories">
+        <h1>Expense Categories</h1>
+
+        <div class="categories-list">
+            <h3>Food</h3>
+            <p>$300</p>
+        </div>
+
+        <div class="categories-list">
+            <h3>Shopping</h3>
+            <p>$550</p>
+        </div>
+
+        <div class="categories-list">
+            <h3>Transport</h3>
+            <p>$150</p>
+        </div>
+
+        <div class="categories-list">
+            <h3>Entertainment</h3>
+            <p>$200</p>
+        </div>
+    </div>
+
+    <div class="transactions">
+        <h1>Recent Transactions</h1>
+
+        <div class="transaction">
+            <h3>Grocery Store</h3>
+            <p class="date">Feb 7, 2026</p>
+            <p class="amount">-$80</p>
+        </div>
+
+        <div class="transaction">
+            <h3>Movie Night</h3>
+            <p class="date">Feb 11, 2026</p>
+            <p class="amount">-$30</p>
+        </div>
+
+        <div class="transaction">
+            <h3>Shopping</h3>
+            <p class="date">Feb 14, 2026</p>
+            <p class="amount">-$50</p>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
+
